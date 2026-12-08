@@ -343,14 +343,4 @@ I am open to professional networking, collaboration and opportunities in Data An
 
 ---
 
-<div align="center">
 
-### Prateek Dhall | PD Analytics
-
-**Data → Analysis → Insights → Decisions**
-
-*Turning data into actionable business intelligence.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:244C3B,100:438765&height=100&section=footer" width="100%" />
-
-</div>
