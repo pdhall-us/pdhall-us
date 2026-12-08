@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Hi there, I'm Prateek Dhall 👋
+Prateek Dhall 👋
 
 ### Data Analytics | Business Intelligence | Python | SQL
 
